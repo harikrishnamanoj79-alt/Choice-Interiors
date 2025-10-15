@@ -1,0 +1,79 @@
+/* -------------------- Variables -------------------- */
+:root {
+  --main-wine: #6a0f1a;
+  --hover-wine: #8b1c2e;
+  --white: #ffffff;
+  --beige: #f5ebdc;
+}
+
+
+/* -------------------- Signup Container -------------------- */
+.signup-container {
+  background-color: var(--main-wine);
+  min-height: 100vh;
+  padding-top: 80px; 
+}
+
+/* Signup Box */
+.signup-box {
+  background-color: var(--white);
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Form inputs */
+.signup-box input.form-control {
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* Button */
+.btn-auth {
+  background-color: var(--main-wine);
+  color: var(--white);
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-auth:hover {
+  background-color: var(--hover-wine);
+}
+
+/* Links */
+.signup-box a {
+  color: var(--main-wine);
+  text-decoration: none;
+}
+.signup-box a:hover {
+  color: var(--hover-wine);
+  text-decoration: underline;
+}
+
+/* Back to Top */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: var(--main-wine);
+  color: var(--white);
+  border: none;
+  outline: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  z-index: 9999;
+}
+#backToTop:hover {
+  background-color: var(--hover-wine);
+}
